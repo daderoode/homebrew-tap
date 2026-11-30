@@ -3,9 +3,9 @@
 class ControlTower < Formula
   desc "Taskboard for a team of Claude Code agents"
   homepage "https://github.com/daderoode/control-tower"
-  url "https://github.com/daderoode/homebrew-tap/releases/download/control-tower-v0.9.1/tower-v0.9.1-aarch64-apple-darwin.tar.gz"
-  version "0.9.1"
-  sha256 "5f3bff2ae9c78ea837b93b130af6849ac0db73d7abb8cdc78f7840776236d073"
+  url "https://github.com/daderoode/homebrew-tap/releases/download/control-tower-v0.9.2/tower-v0.9.2-aarch64-apple-darwin.tar.gz"
+  version "0.9.2"
+  sha256 "bee05a4108dad536b7201cd8aeb60237e8ec046a29aa17555f68840771ecff7b"
 
   # Built for macOS on Apple silicon only: Homebrew refuses it anywhere else, with
   # its own message, rather than install nothing. An Intel Mac keeps v0.3.1, the last
